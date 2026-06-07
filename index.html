@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LNG Terminal Delivery Platform - ICE / CryoSafe / Brunel</title>
+  <meta name="description" content="Digital delivery and assurance layer for LNG terminals, powered by AquipCore. Demonstration prototype." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a3a5c'/><polygon points='50,18 82,72 18,72' fill='%230f8a9c'/><polygon points='50,40 68,72 32,72' fill='%23f2a900'/></svg>" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="app">
+  <!-- ===================== Sidebar ===================== -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo-row">
+        <div class="mark">ICB</div>
+        <div class="title">LNG Terminal<br/>Delivery Platform</div>
+      </div>
+      <div class="partners"><b>ICE</b> &middot; <b>CryoSafe</b> &middot; <b>Brunel</b></div>
+      <div class="tag">Digital delivery layer powered by AquipCore</div>
+    </div>
+    <nav class="nav" id="nav">
+      <div class="nav-section">Overview</div>
+      <a data-view="exec" class="active"><span class="ico">&#9632;</span> Executive Dashboard</a>
+      <div class="nav-section">Assurance &amp; Readiness (ICE)</div>
+      <a data-view="pra"><span class="ico">&#9650;</span> Project Risk Assurance</a>
+      <a data-view="stagegate"><span class="ico">&#9670;</span> Stage-Gate Readiness</a>
+      <a data-view="completions"><span class="ico">&#9636;</span> Completions &amp; Commissioning</a>
+      <a data-view="handover"><span class="ico">&#8644;</span> Handover / Transition</a>
+      <div class="nav-section">Technical Authority (CryoSafe)</div>
+      <a data-view="maint"><span class="ico">&#9881;</span> Maintenance (PM/CM)</a>
+      <a data-view="reli"><span class="ico">&#9889;</span> Reliability &amp; Integrity</a>
+      <a data-view="moc"><span class="ico">&#8635;</span> Management of Change</a>
+      <a data-view="hsse"><span class="ico">&#10010;</span> HSSE</a>
+      <div class="nav-section">Workforce (Brunel)</div>
+      <a data-view="workforce"><span class="ico">&#9823;</span> Workforce Mobilisation</a>
+    </nav>
+    <div class="foot">
+      Demonstration prototype<br/>Illustrative data only
+    </div>
+  </aside>
+
+  <!-- ===================== Main ===================== -->
+  <div class="main">
+    <div class="demo-banner">
+      Demonstration prototype - illustrative data for a representative greenfield LNG terminal programme. Not live operational data.
+    </div>
+    <header class="topbar">
+      <div>
+        <div class="page-title" id="pageTitle">Executive Dashboard</div>
+        <div class="page-sub" id="pageSub">Northwind LNG Import &amp; Regasification Terminal - programme overview</div>
+      </div>
+      <div class="spacer"></div>
+      <span class="owner" id="ownerChip">One Team</span>
+      <span class="meta-chip">Programme: <b>&nbsp;Northwind LNG</b></span>
+      <span class="meta-chip">Data date: <b>&nbsp;08 Jun 2026</b></span>
+    </header>
+
+    <main class="content" id="content">
+      <!-- Views injected / populated by app.js -->
+      <section class="view active" id="view-exec"></section>
+      <section class="view" id="view-pra"></section>
+      <section class="view" id="view-stagegate"></section>
+      <section class="view" id="view-completions"></section>
+      <section class="view" id="view-handover"></section>
+      <section class="view" id="view-maint"></section>
+      <section class="view" id="view-reli"></section>
+      <section class="view" id="view-moc"></section>
+      <section class="view" id="view-hsse"></section>
+      <section class="view" id="view-workforce"></section>
+    </main>
+
+    <footer class="footer">
+      <span><b>ICE</b> (Assurance &amp; Readiness) &middot; <b>CryoSafe</b> (Technical Authority) &middot; <b>Brunel</b> (Workforce &amp; Mobility)</span>
+      <span class="spacer"></span>
+      <span>One Team delivery model - From Concept to Completion</span>
+      <span>Digital layer powered by AquipCore</span>
+    </footer>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
